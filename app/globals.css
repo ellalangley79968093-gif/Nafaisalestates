@@ -43,3 +43,6 @@
 
 /* Ensure property photographs render as real images with a visible fallback. */
 .listing-photo{position:relative;overflow:hidden}.listing-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}.listing-photo span,.listing-photo b{position:relative;z-index:1}.detail-image{overflow:hidden}.detail-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.detail-image>span{z-index:1}
+
+/* Keep the mobile navigation drawer above the page header and content. */
+@media(max-width:640px){.mobile-menu{z-index:60}.mobile-drawer{z-index:55}}
