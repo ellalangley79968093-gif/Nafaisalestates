@@ -40,3 +40,6 @@
 .journal-teaser p{font-size:11px;color:#777}
 .journal-teaser>a{font-size:9px;letter-spacing:1.2px;white-space:nowrap;border-bottom:1px solid #c8102e;padding:12px 0}
 @media(max-width:640px){.mobile-menu{display:flex}.topbar{z-index:35}.editorial-grid{grid-template-columns:1fr;gap:28px}.editorial-image{min-height:300px}.home-services{padding:80px 7%}.service-grid{grid-template-columns:1fr;gap:22px}.home-services h2{font-size:56px;margin-bottom:35px}.journal-teaser{align-items:flex-start;flex-direction:column}.journal-teaser h3{font-size:30px}.hero-bottom{font-size:7px}.vertical-note{display:none}}
+
+/* Ensure property photographs render as real images with a visible fallback. */
+.listing-photo{position:relative;overflow:hidden}.listing-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}.listing-photo span,.listing-photo b{position:relative;z-index:1}.detail-image{overflow:hidden}.detail-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.detail-image>span{z-index:1}
