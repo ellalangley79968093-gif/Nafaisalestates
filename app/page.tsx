@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowRight, ArrowUpRight, Building2, Globe2, Menu, MoveUpRight, Play, Sparkles } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Menu, Play, Sparkles } from "lucide-react";
 
 const homes = [
   { name: "The Palm Residence", place: "Palm Jumeirah, Dubai", price: "From $8,450,000", type: "WATERFRONT VILLA", image: "photo-1613490493576-7 각" },
