@@ -1,4 +1,5 @@
-import { ArrowDown, ArrowUpRight, Sparkles } from "lucide-react";\nimport MobileNav from "@/components/mobile-nav";
+import { ArrowDown, ArrowUpRight, Sparkles } from "lucide-react";
+import MobileNav from "@/components/mobile-nav";
 
 const homes = [
   { name: "The Palm Residence", place: "Palm Jumeirah, Dubai", price: "From $8,450,000", type: "WATERFRONT VILLA", image: "photo-1600210492486-724fe5c67fb0" },
