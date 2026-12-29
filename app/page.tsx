@@ -12,7 +12,7 @@ export default function Home() {
   return <main>
     <header className="topbar">
       <a className="brand" href="#"><span className="brand-mark">F<span>.</span></span><span className="brand-name">FAISAL ESTATES<small>PRIVATE PROPERTY COLLECTION</small></span></a>
-      <nav className="desktop-nav"><a href="#properties">Properties</a><a href="#destinations">Destinations</a><a href="#approach">Our approach</a><a href="#journal">Journal</a></nav>
+      <nav className="desktop-nav"><a href="/properties">Properties</a><a href="#destinations">Destinations</a><a href="#approach">Our approach</a><a href="#journal">Journal</a></nav>
       <a className="header-contact" href="https://wa.me/2349050367616" target="_blank" rel="noreferrer">ENQUIRE <ArrowUpRight size={14}/></a>
       <button className="mobile-menu" aria-label="Menu"><Menu/></button>
     </header>
@@ -23,7 +23,7 @@ export default function Home() {
         <p className="eyebrow"><span/> A MORE CONSIDERED WAY TO LIVE</p>
         <h1>Beyond properties.<br/><em>Extraordinary living.</em></h1>
         <p className="hero-copy">A considered collection of remarkable homes and rare opportunities in the world’s most inspiring destinations.</p>
-        <div className="hero-actions"><a className="button button-light" href="#properties">EXPLORE COLLECTION <ArrowUpRight size={16}/></a><a className="text-link" href="#approach"><span className="play"><Play size={12} fill="currentColor"/></span> DISCOVER OUR WORLD</a></div>
+        <div className="hero-actions"><a className="button button-light" href="/properties">EXPLORE COLLECTION <ArrowUpRight size={16}/></a><a className="text-link" href="#approach"><span className="play"><Play size={12} fill="currentColor"/></span> DISCOVER OUR WORLD</a></div>
       </div>
       <div className="hero-bottom"><span>01 / 04</span><span className="hero-location">PRIVATE RESIDENCES · GLOBAL PERSPECTIVE</span><a href="#properties">SCROLL TO DISCOVER <ArrowDown size={13}/></a></div>
       <div className="vertical-note">INDEPENDENT PROPERTY ADVISORY · EST. FOR THE EXTRAORDINARY</div>
